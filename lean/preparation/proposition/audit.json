@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero is in both domains. At row zero every positive column is forced to vanish and column zero is allowed.",
+      "clause": "field-and-lower-triangular-array",
+      "conclusion": "The same array is represented by the resulting triple of series across all natural row and column indices.",
+      "definitions": "A lower triangular array has zero entries whenever the column index is strictly greater than the row index.",
+      "dependencies": "The field convention comes from journal page 2 and the triangular array is the subject of the conjecture on page 27.",
+      "hypotheses": "The field instance provides the coefficients and the triangular premise determines the finite support of each row.",
+      "nonvacuity": "The identity array of any field realizes these domain and triangular conditions.",
+      "quantifiers": "The field and matrix are arbitrary and the triangular condition is quantified over every pair of natural indices.",
+      "scope_and_credit": "This is the general input array in Barry’s conjecture, with no further constraint on the size of the array.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the product of the two diagonal entries equals one. Each larger leading block gives the same condition on its diagonal.",
+      "clause": "invertibility",
+      "conclusion": "Invertibility gives the meaning of the production formula and implies that each diagonal entry of the original matrix is nonzero.",
+      "definitions": "For each leading square block, triangularity makes the finite row identity into a right-inverse identity of square matrices. Their inverses are lower triangular and compatible.",
+      "dependencies": "This premise is implicit in the inverse appearing in the definition of the production matrix on journal page 20.",
+      "hypotheses": "The inverse condition is applied with the triangular hypothesis. A two-sided inverse in the triangular array algebra also supplies the displayed right-inverse witness.",
+      "nonvacuity": "The identity array itself provides an inverse witness, over any coefficient field.",
+      "quantifiers": "There is one right-inverse witness for the array, and the identity holds for every pair of natural indices.",
+      "scope_and_credit": "The finite row identity encodes the invertibility required to apply Barry’s production-matrix definition to the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first row reads the zeroth coefficient of the first-column series and the zeroth coefficient of the first stripe, followed by zeros.",
+      "clause": "two-striped-production",
+      "conclusion": "The embedded production entries give the matrix that takes the original array to its top-row deletion by right multiplication.",
+      "definitions": "The nested cases select the first-column coefficient, an out-of-band zero, or the coefficient of one of the two alternating stripe series.",
+      "dependencies": "Equation Ten on journal page 20 gives the alternating entries explicitly, with the second column carrying the first stripe.",
+      "hypotheses": "The zeroth-column case is selected first. In positive columns at most one above the row index, the stripe index is the row index plus one minus the column index.",
+      "nonvacuity": "The identity array has the shift production with both stripe series equal to one and the first-column series zero.",
+      "quantifiers": "For a chosen triple of stripe series the production entries are specified at every row and column used by the recurrence.",
+      "scope_and_credit": "The stripes encode the production form in Barry’s hypothesis with the paper’s displayed array indexed from zero.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial row recurrence uses only the summand with index zero. For columns beyond the next row all summands vanish.",
+      "clause": "finite-row-recurrence",
+      "conclusion": "The Lean finite sum computes the entry in the succeeding row at the original column index with the prescribed production factors.",
+      "definitions": "Deleting the top row shifts the row index by one. Multiplication by the original matrix converts the production definition to the row recurrence.",
+      "dependencies": "The rule uses the production definition on journal page 20 and the finite support provided by lower triangularity.",
+      "hypotheses": "Triangularity bounds the row sum at the current row index and invertibility lets the recurrence recover the production identity.",
+      "nonvacuity": "For the identity array, the shift production sends each row with a single unit entry to the next such row.",
+      "quantifiers": "The row recurrence runs over every natural row and column, using the same production series at each row.",
+      "scope_and_credit": "This is Barry’s production rule expressed entrywise for an infinite array using finite sums.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first tested degree is one. Degree zero is an even degree and remains available in the sum.",
+      "clause": "even-sum-of-stripes",
+      "conclusion": "Together with the other premises this is the parity condition used to obtain the Sprugnoli form.",
+      "definitions": "An even formal power series is supported in even degrees, expressed by vanishing of the odd coefficients of its sum.",
+      "dependencies": "The coefficient formulation is valid over the field convention from page 2 and does not divide by two.",
+      "hypotheses": "The evenness premise concerns the joint stripe sum. Coefficients of the two series may cancel at odd degrees.",
+      "nonvacuity": "Both stripe series can be the constant series one in every field, including characteristic two.",
+      "quantifiers": "Every nonnegative index enumerates one odd degree, so the condition constrains all odd coefficients of the stripe sum.",
+      "scope_and_credit": "Barry includes this assumption in Conjecture Thirty-Eight on page 27 and proves its necessity in Proposition Thirty-Five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two order-one series first have a nonzero term at degree one. The first series can have a nonzero term already at degree zero.",
+      "clause": "sprugnoli-series-of-orders-zero-and-one",
+      "conclusion": "The displayed nonvanishing and vanishing conditions realize the series orders prescribed by the Sprugnoli definition.",
+      "definitions": "Order zero requires a nonzero constant coefficient. Order one requires zero constant coefficient and nonzero coefficient of degree one.",
+      "dependencies": "The definitions of the classes of series are on journal page 2 and Definition Three selects the classes on page 5.",
+      "hypotheses": "The triple is supplied under all premises of the conjecture, with a common coefficient field for the input and the witnesses.",
+      "nonvacuity": "For the identity array the first series can be one and the other two can both be the monomial of degree one.",
+      "quantifiers": "A single existential triple of formal power series witnesses all of the subsequent coefficient and array conditions.",
+      "scope_and_credit": "The existential triple represents Barry’s Sprugnoli conclusion for the whole input matrix.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index zero forces the constant coefficient to vanish and is consistent with the separate order-one condition.",
+      "clause": "odd-support-of-third-series",
+      "conclusion": "The Lean even-coefficient equations express the required odd support in the conclusion of Definition Three.",
+      "definitions": "Multiplying a series in the square of the indeterminate by the indeterminate gives precisely support in the odd degrees.",
+      "dependencies": "The odd-series clause is on journal page 5. It is expressed in coefficients over the same field as the input.",
+      "hypotheses": "The odd support belongs to the third series only. The degree-one coefficient of that series must still be nonzero.",
+      "nonvacuity": "The monomial of degree one has odd support and supplies the third series for the identity array.",
+      "quantifiers": "The vanishing condition holds for every even degree of the same third series in the existential triple.",
+      "scope_and_credit": "Barry’s Sprugnoli definition prescribes this property of the third series in addition to its order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At exponent zero the generated columns are the first series and its product with the second series. Subsequent columns use higher powers.",
+      "clause": "even-and-odd-column-families",
+      "conclusion": "The two equations cover every natural column and identify every entry with the required formal series coefficient.",
+      "definitions": "The coefficient of row degree is taken from a product with the same power of the indeterminate times the third series. The first order-one series occurs in odd columns.",
+      "dependencies": "The column formulas are the even and odd cases of the coefficient extraction in Definition Three on journal page 5.",
+      "hypotheses": "The families use the witnesses whose orders and parity are established by the preceding clauses of the conclusion.",
+      "nonvacuity": "For the identity array the first series is one and the two order-one series are both the degree-one monomial, giving a unit at the diagonal in each family.",
+      "quantifiers": "Every row and every natural column parameter are quantified in both families, with one triple shared by the two formulas.",
+      "scope_and_credit": "The pair of equations expresses the whole matrix representation demanded by Barry’s conjecture on page 27.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c137e26f57931f399e3acce5a92e552794614ad560b5063f54b397a3aaeebc44",
+  "repository": "lean4human/L4H-20261213-080232-CDE5-TwoStripedProductionWithEvenSumForcesSprugnoliForm",
+  "reviewer_operation": "site-review-P-cNrdS106vwKP4bDjCeY8CtXYX4CEnEB-VYpW0AUv4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Conjecture Thirty-Eight is the complete sufficiency statement on journal page 27. The frozen text specifies the production definition and every case of Equation Ten on page 20, the parity of the stripe sum, and all of Definition Three on page 5. The Lean target encodes the inverse by finite row identities and covers both full column families with one triple satisfying the required orders and odd support.",
+  "source_digest": "33c49f9d997691c6e021a156da58217e66f2229ca7fb90b7cdf12ed09d722bd4",
+  "target_id": "proposition"
+}
