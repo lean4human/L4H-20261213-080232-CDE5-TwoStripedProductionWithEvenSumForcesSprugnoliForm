@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "4039194252fd2a77c0e6d227143ca38c66249a95b29041739ca2d5afc9884c73",
-      "source": {
-        "revision": "d5fd4b9eef43f41a1f7e4db35a5040981de36fb8",
-        "path": "README.md",
-        "sha256": "33c49f9d997691c6e021a156da58217e66f2229ca7fb90b7cdf12ed09d722bd4",
-        "authors": [
-          "Paul Barry"
-        ],
-        "locator": "Conjecture Thirty-Eight on page 27. Definition Three on page 5 and Equation Ten on page 20 specify the matrix and the production rule.",
-        "prior_credit": "Paul Barry derived the two-striped production form and the evenness condition in Section Eight of the journal article. The linked Trureturing theorem proves the sufficiency direction over every field."
-      },
       "reading": {
         "en": {
           "statement": "Prove that under the stated assumptions \\(M\\) is a Sprugnoli matrix. In the sense of Definition 3, this means finding \\(g,f_1,f_2\\in K[[x]]\\) such that \\(g(0)\\ne 0\\), both \\(f_1\\) and \\(f_2\\) have order one, and \\(f_2\\in xK[[x^2]]\\). For every \\(n,m\\in\\mathbb N\\), the entries must satisfy\n\\[\nM_{n,2m}=[x^n]\\,g(x)(x f_2(x))^m,\\qquad\nM_{n,2m+1}=[x^n]\\,g(x)f_1(x)(x f_2(x))^m.\n\\]",
@@ -35,7 +23,43 @@
           "title": "巴里关于 Sprugnoli 矩阵双条纹生产判据的猜想 38",
           "value": "充分性结论说明，逐行生成矩阵的递推式足以恢复 Sprugnoli 矩阵的两族列生成函数。结合原文证明的必要性，即可用生产规则刻画这类矩阵。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The recurrence at row zero has one summand. Column zero uses the separate first stripe and the column immediately above the diagonal uses a degree-zero coefficient. The two output formulas at exponent zero give the first two columns.",
+        "correspondence": {
+          "conclusion": "One common triple of series supplies a nonzero constant coefficient for the first, order one for the second and third, odd support for the third, and the required entries of every even and odd column.",
+          "correspondence": "The triangular row sums express the production identity after multiplying by the original matrix. The finite right-inverse identity is equivalent to invertibility by taking the compatible inverses of the triangular leading blocks.",
+          "definitions": "Journal page 2 defines the coefficient field and series of orders zero and one. Definition Three on page 5 gives both column families. Page 20 defines the production matrix by deletion of the top row and specifies the stripes in Equation Ten.",
+          "hypotheses": "The target assumes a zero-indexed lower triangular array, a finite row right inverse, the row recurrence with all four cases of the production array, and vanishing of every odd coefficient of the sum of the stripe series.",
+          "reviewer": "site-review-P-cNrdS106vwKP4bDjCeY8CtXYX4CEnEB-VYpW0AUv4",
+          "scope": "The target is Barry’s complete sufficiency conjecture. The article establishes necessity in Section Eight, including Proposition Thirty-Five, and leaves sufficiency as the conjecture on page 27.",
+          "source_statement": "Paul Barry poses Conjecture Thirty-Eight at the end of the production-matrix section on journal page 27. It asks for the sufficiency of the two-striped form with an even sum of its two stripe series."
+        },
+        "dependencies": "The frozen target uses Mathlib natural numbers, finite sums, field multiplication, and formal power series. The mathematical correspondence uses pages 2, 5, 20 and 27 of the fixed journal edition.",
+        "domains": "The matrix is indexed by all natural row and column indices starting at zero. Coefficients belong to a field and series are formal. The parity clauses use the vanishing of coefficients of specified degrees.",
+        "evidence": {
+          "audit_sha256": "196ef6cce29aab5395df57f6756e3c3139c8e85cb206c56707deaace1da0213f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c137e26f57931f399e3acce5a92e552794614ad560b5063f54b397a3aaeebc44"
+        },
+        "nonvacuity": "The infinite identity array over any field satisfies the premises with both stripe series equal to one and the first-column series zero. Its Sprugnoli triple consists of the unit series and two copies of the series of degree one with coefficient one.",
+        "preparer": "site-publication-d5fd4b9eef43f41a1f7e4db35a5040981de36fb8",
+        "reviewer": "site-review-P-cNrdS106vwKP4bDjCeY8CtXYX4CEnEB-VYpW0AUv4",
+        "source_sha256": "33c49f9d997691c6e021a156da58217e66f2229ca7fb90b7cdf12ed09d722bd4",
+        "target_digest": "4039194252fd2a77c0e6d227143ca38c66249a95b29041739ca2d5afc9884c73"
+      },
+      "source": {
+        "authors": [
+          "Paul Barry"
+        ],
+        "locator": "Conjecture Thirty-Eight on page 27. Definition Three on page 5 and Equation Ten on page 20 specify the matrix and the production rule.",
+        "path": "README.md",
+        "prior_credit": "Paul Barry derived the two-striped production form and the evenness condition in Section Eight of the journal article. The linked Trureturing theorem proves the sufficiency direction over every field.",
+        "revision": "d5fd4b9eef43f41a1f7e4db35a5040981de36fb8",
+        "sha256": "33c49f9d997691c6e021a156da58217e66f2229ca7fb90b7cdf12ed09d722bd4"
+      },
+      "state": "ready",
+      "target_digest": "4039194252fd2a77c0e6d227143ca38c66249a95b29041739ca2d5afc9884c73"
     }
   }
 }
