@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-080232-CDE5-TwoStripedProductionWithEvenSumForcesSprugnoliForm",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4039194252fd2a77c0e6d227143ca38c66249a95b29041739ca2d5afc9884c73",
+      "source": {
+        "revision": "d5fd4b9eef43f41a1f7e4db35a5040981de36fb8",
+        "path": "README.md",
+        "sha256": "33c49f9d997691c6e021a156da58217e66f2229ca7fb90b7cdf12ed09d722bd4",
+        "authors": [
+          "Paul Barry"
+        ],
+        "locator": "Conjecture Thirty-Eight on page 27. Definition Three on page 5 and Equation Ten on page 20 specify the matrix and the production rule.",
+        "prior_credit": "Paul Barry derived the two-striped production form and the evenness condition in Section Eight of the journal article. The linked Trureturing theorem proves the sufficiency direction over every field."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that under the stated assumptions \\(M\\) is a Sprugnoli matrix. In the sense of Definition 3, this means finding \\(g,f_1,f_2\\in K[[x]]\\) such that \\(g(0)\\ne 0\\), both \\(f_1\\) and \\(f_2\\) have order one, and \\(f_2\\in xK[[x^2]]\\). For every \\(n,m\\in\\mathbb N\\), the entries must satisfy\n\\[\nM_{n,2m}=[x^n]\\,g(x)(x f_2(x))^m,\\qquad\nM_{n,2m+1}=[x^n]\\,g(x)f_1(x)(x f_2(x))^m.\n\\]",
+          "title": "Barry’s Conjecture 38 on Two-Striped Production of Sprugnoli Matrices",
+          "value": "The sufficiency direction gives a criterion for recovering both column families of a Sprugnoli matrix from the recurrence that generates its successive rows. Together with the necessity proved in the article, it characterizes these matrices by their production rule."
+        },
+        "zh": {
+          "statement": "证明在所给假设下 \\(M\\) 是 Sprugnoli 矩阵。按定义 3，需给出 \\(g,f_1,f_2\\in K[[x]]\\)，使得 \\(g(0)\\ne 0\\)，\\(f_1\\) 与 \\(f_2\\) 的阶均为一，且 \\(f_2\\in xK[[x^2]]\\)。矩阵的元素对任意 \\(n,m\\in\\mathbb N\\) 满足\n\\[\nM_{n,2m}=[x^n]\\,g(x)(x f_2(x))^m,\\qquad\nM_{n,2m+1}=[x^n]\\,g(x)f_1(x)(x f_2(x))^m.\n\\]",
+          "title": "巴里关于 Sprugnoli 矩阵双条纹生产判据的猜想 38",
+          "value": "充分性结论说明，逐行生成矩阵的递推式足以恢复 Sprugnoli 矩阵的两族列生成函数。结合原文证明的必要性，即可用生产规则刻画这类矩阵。"
+        }
+      }
+    }
+  }
 }
